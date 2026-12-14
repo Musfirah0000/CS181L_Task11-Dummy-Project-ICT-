@@ -1,0 +1,14 @@
+const themeToggle = document.getElementById("themeToggle");
+const pingBtn = document.getElementById("pingBtn");
+const statusText = document.getElementById("statusText");
+
+let clickCount = 0;
+
+themeToggle.addEventListener("click", () => {
+  document.body.classList.toggle("dark-mode");
+});
+
+pingBtn.addEventListener("click", () => {
+  clickCount += 1;
+  statusText.textContent = `JavaScript is active! Test button clicked ${clickCount} time(s).`;
+});
